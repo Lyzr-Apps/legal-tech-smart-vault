@@ -1,0 +1,38 @@
+{
+  "workflow_created": true,
+  "agents": [
+    {
+      "name": "Matter Intake Agent",
+      "agent_id": "696687cce2fc11fb41b4602f",
+      "type": "Independent",
+      "status": "created",
+      "trigger": "Submit Matter on Matter Submission Screen",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "response_schema": "response_schemas/matter_intake_agent_response.json"
+    },
+    {
+      "name": "Contract Analysis & Drafting Agent",
+      "agent_id": "696687ebe2fc11fb41b46037",
+      "type": "Independent",
+      "status": "created",
+      "trigger": "Generate Draft on Matter Detail Screen",
+      "model": "gpt-4.1",
+      "temperature": 0.4,
+      "response_schema": "response_schemas/contract_analysis_drafting_agent_response.json"
+    },
+    {
+      "name": "Lawyer Review Agent",
+      "agent_id": "6966880de2fc11fb41b46044",
+      "type": "Independent",
+      "status": "created",
+      "trigger": "Start Review on Lawyer Review Dashboard",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "response_schema": "response_schemas/lawyer_review_agent_response.json"
+    }
+  ],
+  "workflow_pattern": "Multiple Independent Agents",
+  "total_agents": 3,
+  "creation_timestamp": "2026-01-13T00:00:00Z"
+}

@@ -1,0 +1,67 @@
+{
+  "agent_name": "Matter Intake Agent",
+  "agent_id": "696687cce2fc11fb41b4602f",
+  "test_message": "I need help drafting an employment agreement for our first software engineer hire. The role is for a Senior Full-Stack Developer in California. We want to include a 4-year vesting schedule for equity, non-compete clause, and IP assignment. Start date is in 3 weeks. We're a Delaware C-Corp with 5 employees.",
+  "expected_purpose": "parser",
+  "timestamp": "2026-01-13T18:01:24.927665",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "matter_id": "MAT-EMP-20240611-001",
+      "contract_type": "Employment Agreement",
+      "parties": [
+        {
+          "name": "Delaware C-Corp (Client Startup)",
+          "role": "Client"
+        },
+        {
+          "name": "Senior Full-Stack Developer Candidate",
+          "role": "Counterparty"
+        }
+      ],
+      "key_terms": [
+        {
+          "term": "Equity Vesting",
+          "description": "4-year vesting schedule for equity granted to the employee"
+        },
+        {
+          "term": "Non-Compete Clause",
+          "description": "Restriction on working for or founding competing companies (note: special consideration may be needed due to California law)"
+        },
+        {
+          "term": "IP Assignment",
+          "description": "All intellectual property developed during employment will be assigned to the company"
+        },
+        {
+          "term": "Start Date",
+          "description": "Employee to commence employment in 3 weeks from today"
+        },
+        {
+          "term": "Jurisdiction",
+          "description": "Employment will be governed under California law"
+        },
+        {
+          "term": "Company Structure",
+          "description": "Delaware C-Corp with 5 total employees"
+        }
+      ],
+      "urgency_level": "High",
+      "complexity_level": "Moderate",
+      "estimated_hours": 5,
+      "summary": "The client, a Delaware C-Corp with 5 employees, seeks an employment agreement for their first software engineer hire\u2014a Senior Full-Stack Developer in California. The agreement should include a standard 4-year equity vesting schedule, a non-compete clause (with careful consideration due to California's legal landscape), an IP assignment provision, and a start date in three weeks. The matter involves standard terms but requires some customization for the equity and non-compete aspects, as well as compliance with California employment laws.",
+      "flags": [
+        "Non-compete enforceability in California",
+        "Ensure IP assignment covers all relevant work product",
+        "Time-sensitive: Start date in 3 weeks"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Matter Intake Agent",
+      "timestamp": "2024-06-11T09:27:00Z",
+      "trigger_source": "Submit Matter on Matter Submission Screen"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"matter_id\": \"MAT-EMP-20240611-001\",\n    \"contract_type\": \"Employment Agreement\",\n    \"parties\": [\n      {\"name\": \"Delaware C-Corp (Client Startup)\", \"role\": \"Client\"},\n      {\"name\": \"Senior Full-Stack Developer Candidate\", \"role\": \"Counterparty\"}\n    ],\n    \"key_terms\": [\n      {\"term\": \"Equity Vesting\", \"description\": \"4-year vesting schedule for equity granted to the employee\"},\n      {\"term\": \"Non-Compete Clause\", \"description\": \"Restriction on working for or founding competing companies (note: special consideration may be needed due to California law)\"},\n      {\"term\": \"IP Assignment\", \"description\": \"All intellectual property developed during employment will be assigned to the company\"},\n      {\"term\": \"Start Date\", \"description\": \"Employee to commence employment in 3 weeks from today\"},\n      {\"term\": \"Jurisdiction\", \"description\": \"Employment will be governed under California law\"},\n      {\"term\": \"Company Structure\", \"description\": \"Delaware C-Corp with 5 total employees\"}\n    ],\n    \"urgency_level\": \"High\",\n    \"complexity_level\": \"Moderate\",\n    \"estimated_hours\": 5,\n    \"summary\": \"The client, a Delaware C-Corp with 5 employees, seeks an employment agreement for their first software engineer hire\u2014a Senior Full-Stack Developer in California. The agreement should include a standard 4-year equity vesting schedule, a non-compete clause (with careful consideration due to California's legal landscape), an IP assignment provision, and a start date in three weeks. The matter involves standard terms but requires some customization for the equity and non-compete aspects, as well as compliance with California employment laws.\",\n    \"flags\": [\"Non-compete enforceability in California\", \"Ensure IP assignment covers all relevant work product\", \"Time-sensitive: Start date in 3 weeks\"]\n  },\n  \"metadata\": {\n    \"agent_name\": \"Matter Intake Agent\",\n    \"timestamp\": \"2024-06-11T09:27:00Z\",\n    \"trigger_source\": \"Submit Matter on Matter Submission Screen\"\n  }\n}"
+}

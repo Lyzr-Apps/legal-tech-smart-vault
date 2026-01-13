@@ -1,0 +1,153 @@
+{
+  "agent_name": "Contract Analysis & Drafting Agent",
+  "agent_id": "696687ebe2fc11fb41b46037",
+  "test_message": "Matter: Employment Agreement for Senior Full-Stack Developer. Key terms: California employee, 4-year equity vesting, non-compete clause, IP assignment, Delaware C-Corp employer. Please draft the agreement and provide clause-by-clause analysis highlighting any legal risks.",
+  "expected_purpose": "analyzer",
+  "timestamp": "2026-01-13T18:02:25.020991",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "analysis_type": "New Draft",
+      "contract_type": "Employment Agreement",
+      "draft_document": "EMPLOYMENT AGREEMENT\n\nThis Employment Agreement (\"Agreement\") is made and entered into as of [Date], by and between [Employee Name] (\"Employee\"), residing at [Employee Address], and [Company Name], a Delaware corporation (\"Company\"), with its principal place of business at [Company Address].\n\n1. Position and Duties\n1.1 Title: Employee shall serve as Senior Full-Stack Developer.\n1.2 Duties: Employee shall perform all duties, and comply with all policies, as are reasonably assigned from time to time by the Company and consistent with their position.\n1.3 Work Location: Employee shall primarily perform duties at [Work Location], California, or such other place as may be specified by the Company.\n\n2. Term of Employment\n2.1 Commencement: Employment shall commence on [Start Date].\n2.2 At-Will Employment: Employment is at-will and may be terminated by either party at any time, with or without cause or advance notice.\n\n3. Compensation and Benefits\n3.1 Salary: Employee shall receive a salary of $[Amount] per year, payable in accordance with the Company\u2019s standard payroll practices.\n3.2 Benefits: Employee shall be eligible to participate in the benefit plans and programs of the Company, subject to the terms of those plans.\n3.3 Expenses: The Company shall reimburse reasonable, necessary out-of-pocket business expenses incurred by Employee in furtherance of Company business, consistent with Company policy.\n\n4. Equity Compensation\n4.1 Grant: Subject to approval by the Board of Directors, Employee will be granted stock options or restricted stock under the Company\u2019s equity plan for [Number] shares of Company common stock.\n4.2 Vesting: The equity grant will vest over four (4) years, with 25% vesting on the first anniversary of the vesting start date, and the remaining 75% vesting in equal monthly installments over the next 36 months, subject to continued employment.\n4.3 Terms: The equity grant shall be governed by the terms and conditions of the applicable equity plan and award agreement.\n\n5. Confidentiality and Proprietary Information\n5.1 Employee agrees to sign and comply with the Company\u2019s standard Proprietary Information and Inventions Assignment Agreement (PIIAA) attached as Exhibit A.\n\n6. Intellectual Property Assignment\n6.1 Employee agrees that all inventions, works of authorship, developments, and innovations that they conceive or develop during employment, and that relate to the business of the Company, are the exclusive property of the Company, as outlined in the PIIAA.\n\n7. Non-Compete/Restriction on Post-Employment Activity\n7.1 Employee acknowledges that California law prohibits the enforcement of non-compete clauses against employees. Notwithstanding, Employee agrees not to use or disclose the Company\u2019s confidential information to benefit a competitor at any time.\n7.2 Nothing in this Section, or elsewhere in the Agreement, is intended or shall be construed to unlawfully restrict Employee\u2019s rights under California law.\n\n8. At-Will Employment Acknowledgement\n8.1 This Agreement does not constitute a guarantee of employment for any specific duration. Employment is at-will.\n\n9. Termination\n9.1 Either party may terminate employment at any time, with or without cause or notice.\n9.2 Upon termination, Employee shall promptly return all Company property and confidential information.\n\n10. Miscellaneous\n10.1 Governing Law: This Agreement shall be governed by and construed in accordance with the laws of the State of California (as to employment matters) and the State of Delaware (as to corporate and equity matters), without regard to conflicts of laws principles.\n10.2 Entire Agreement: This Agreement, together with any equity plan documents and the PIIAA, is the entire agreement between the parties and supersedes all prior representations.\n10.3 Amendments: Any amendments must be in writing and signed by both parties.\n\nIN WITNESS WHEREOF, the parties have executed this Agreement as of the date first written above.\n\n[Company Name]                           [Employee Name]\nBy: _____________________           By: ____________________\nName: ___________________           Name: ________________\nTitle: ____________________           Date: ________________\nDate: ____________________\n\nEXHIBIT A: PROPRIETARY INFORMATION AND INVENTIONS ASSIGNMENT AGREEMENT",
+      "clause_analysis": [
+        {
+          "clause_number": "1",
+          "clause_title": "Position and Duties",
+          "original_text": "Employee shall serve as Senior Full-Stack Developer... perform all duties... comply with all policies...",
+          "risk_level": "Low",
+          "issues": [],
+          "legal_reasoning": "Clearly defines job title and responsibilities. Standard language.",
+          "suggested_revision": ""
+        },
+        {
+          "clause_number": "2",
+          "clause_title": "Term of Employment",
+          "original_text": "Employment shall commence... Employment is at-will and may be terminated by either party at any time...",
+          "risk_level": "Low",
+          "issues": [],
+          "legal_reasoning": "Reiterates at-will status as required under California law.",
+          "suggested_revision": ""
+        },
+        {
+          "clause_number": "3",
+          "clause_title": "Compensation and Benefits",
+          "original_text": "Salary of $[Amount]... eligibility for Company benefit plans... expense reimbursement...",
+          "risk_level": "Low",
+          "issues": [],
+          "legal_reasoning": "Standard terms; no problematic provisions identified.",
+          "suggested_revision": ""
+        },
+        {
+          "clause_number": "4",
+          "clause_title": "Equity Compensation",
+          "original_text": "Subject to Board approval, Employee will be granted stock options or restricted stock... vesting over four years...",
+          "risk_level": "Medium",
+          "issues": [
+            "Contingent on Board approval may create uncertainty.",
+            "Equity plan documents control final terms\u2014potential ambiguity if not provided."
+          ],
+          "legal_reasoning": "Standard practice, but Board discretion and separate plan documents could affect employee expectations.",
+          "suggested_revision": "Clarify Board approval is ministerial if possible, and specify that the equity plan and award agreement terms will be provided in advance."
+        },
+        {
+          "clause_number": "5",
+          "clause_title": "Confidentiality and Proprietary Information",
+          "original_text": "Employee agrees to sign and comply with PIIAA...",
+          "risk_level": "Low",
+          "issues": [],
+          "legal_reasoning": "References separate, more detailed agreement covering confidentiality, which is standard and enforceable.",
+          "suggested_revision": ""
+        },
+        {
+          "clause_number": "6",
+          "clause_title": "Intellectual Property Assignment",
+          "original_text": "Employee agrees that all inventions... during employment... are property of the Company...",
+          "risk_level": "Low",
+          "issues": [
+            "Scope of assignment must comply with California Labor Code \u00a72870."
+          ],
+          "legal_reasoning": "California law excludes inventions developed entirely on Employee's own time without using Company resources and not related to business.",
+          "suggested_revision": "Include explicit carve-out per Labor Code \u00a72870 in PIIAA and cross-reference here."
+        },
+        {
+          "clause_number": "7",
+          "clause_title": "Non-Compete/Restriction on Post-Employment Activity",
+          "original_text": "California law prohibits the enforcement of non-compete clauses... Employee agrees not to use or disclose confidential information...",
+          "risk_level": "Medium",
+          "issues": [
+            "Any language beyond restriction on confidential information could be construed as a non-compete and be void under California law."
+          ],
+          "legal_reasoning": "California Business & Professions Code \u00a716600 prohibits non-compete clauses except in very limited circumstances.",
+          "suggested_revision": "Remove any non-compete restrictions and instead focus on confidentiality and non-solicitation (if applicable under law)."
+        },
+        {
+          "clause_number": "8",
+          "clause_title": "At-Will Employment Acknowledgement",
+          "original_text": "This Agreement does not constitute a guarantee of employment for any specific duration...",
+          "risk_level": "Low",
+          "issues": [],
+          "legal_reasoning": "Clear acknowledgment of at-will status per California employment law.",
+          "suggested_revision": ""
+        },
+        {
+          "clause_number": "9",
+          "clause_title": "Termination",
+          "original_text": "Either party may terminate employment at any time... Employee must return all Company property...",
+          "risk_level": "Low",
+          "issues": [],
+          "legal_reasoning": "Standard clause consistent with at-will employment.",
+          "suggested_revision": ""
+        },
+        {
+          "clause_number": "10",
+          "clause_title": "Miscellaneous",
+          "original_text": "Governing law... Entire Agreement... Amendments...",
+          "risk_level": "Low",
+          "issues": [
+            "Split application of California and Delaware law could result in confusion if not carefully managed."
+          ],
+          "legal_reasoning": "California law must apply to wage/hour, employment, and IP matters, while Delaware applies to the company's equity/corporate governance.",
+          "suggested_revision": "Specify scope of each state's law for clarity, explicitly stating that employment law matters are governed by California."
+        }
+      ],
+      "overall_risks": [
+        {
+          "risk_category": "Non-Compete",
+          "severity": "High",
+          "description": "Non-compete clauses are generally void and unenforceable in California, except in narrow circumstances (sale of business, etc.).",
+          "mitigation": "Delete any restrictive language that could be interpreted as a non-compete. Focus on confidential information protection."
+        },
+        {
+          "risk_category": "Intellectual Property Assignment",
+          "severity": "Medium",
+          "description": "Overbroad assignment clauses that do not account for California Labor Code \u00a72870 may be void.",
+          "mitigation": "Include a statutory carve-out and provide clear written notice per law."
+        },
+        {
+          "risk_category": "Equity Grant Uncertainty",
+          "severity": "Medium",
+          "description": "Equity grants subject to Board approval and governed by separate documents could create ambiguity for the employee.",
+          "mitigation": "Clarify that Board approval is a procedural step and provide all equity grant documents up front."
+        }
+      ],
+      "revision_summary": "Key recommended changes include: (1) removing non-compete language or ensuring any restrictions are limited strictly to confidentiality and non-solicitation to be California-compliant, (2) explicitly referencing the California Labor Code \u00a72870 carve-out in IP assignment, and (3) clarifying the status and process for equity grant approvals and documentation.",
+      "client_impact": "These revisions reduce the risk of unenforceable or illegal contract provisions, minimize the potential for future disputes, and ensure compliance with California employee rights\u2014protecting both the company and the employee.",
+      "next_steps": [
+        "Update the Intellectual Property Assignment clause and PIIAA to explicitly reference and comply with CA Labor Code \u00a72870.",
+        "Delete any non-compete terms; focus on confidentiality and (if needed) allowable non-solicitation language.",
+        "Ensure equity grant procedure, vesting, and all relevant documents are provided to the employee.",
+        "Review and align governing law provisions to avoid ambiguity.",
+        "Have legal counsel review the final draft for compliance with California and Delaware law."
+      ]
+    },
+    "metadata": {
+      "agent_name": "Contract Analysis & Drafting Agent",
+      "timestamp": "2024-06-15T15:25:00Z",
+      "trigger_source": "Generate Draft on Matter Detail Screen"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"analysis_type\": \"New Draft\",\n    \"contract_type\": \"Employment Agreement\",\n    \"draft_document\": \"EMPLOYMENT AGREEMENT\\n\\nThis Employment Agreement (\\\"Agreement\\\") is made and entered into as of [Date], by and between [Employee Name] (\\\"Employee\\\"), residing at [Employee Address], and [Company Name], a Delaware corporation (\\\"Company\\\"), with its principal place of business at [Company Address].\\n\\n1. Position and Duties\\n1.1 Title: Employee shall serve as Senior Full-Stack Developer.\\n1.2 Duties: Employee shall perform all duties, and comply with all policies, as are reasonably assigned from time to time by the Company and consistent with their position.\\n1.3 Work Location: Employee shall primarily perform duties at [Work Location], California, or such other place as may be specified by the Company.\\n\\n2. Term of Employment\\n2.1 Commencement: Employment shall commence on [Start Date].\\n2.2 At-Will Employment: Employment is at-will and may be terminated by either party at any time, with or without cause or advance notice.\\n\\n3. Compensation and Benefits\\n3.1 Salary: Employee shall receive a salary of $[Amount] per year, payable in accordance with the Company\u2019s standard payroll practices.\\n3.2 Benefits: Employee shall be eligible to participate in the benefit plans and programs of the Company, subject to the terms of those plans.\\n3.3 Expenses: The Company shall reimburse reasonable, necessary out-of-pocket business expenses incurred by Employee in furtherance of Company business, consistent with Company policy.\\n\\n4. Equity Compensation\\n4.1 Grant: Subject to approval by the Board of Directors, Employee will be granted stock options or restricted stock under the Company\u2019s equity plan for [Number] shares of Company common stock.\\n4.2 Vesting: The equity grant will vest over four (4) years, with 25% vesting on the first anniversary of the vesting start date, and the remaining 75% vesting in equal monthly installments over the next 36 months, subject to continued employment.\\n4.3 Terms: The equity grant shall be governed by the terms and conditions of the applicable equity plan and award agreement.\\n\\n5. Confidentiality and Proprietary Information\\n5.1 Employee agrees to sign and comply with the Company\u2019s standard Proprietary Information and Inventions Assignment Agreement (PIIAA) attached as Exhibit A.\\n\\n6. Intellectual Property Assignment\\n6.1 Employee agrees that all inventions, works of authorship, developments, and innovations that they conceive or develop during employment, and that relate to the business of the Company, are the exclusive property of the Company, as outlined in the PIIAA.\\n\\n7. Non-Compete/Restriction on Post-Employment Activity\\n7.1 Employee acknowledges that California law prohibits the enforcement of non-compete clauses against employees. Notwithstanding, Employee agrees not to use or disclose the Company\u2019s confidential information to benefit a competitor at any time.\\n7.2 Nothing in this Section, or elsewhere in the Agreement, is intended or shall be construed to unlawfully restrict Employee\u2019s rights under California law.\\n\\n8. At-Will Employment Acknowledgement\\n8.1 This Agreement does not constitute a guarantee of employment for any specific duration. Employment is at-will.\\n\\n9. Termination\\n9.1 Either party may terminate employment at any time, with or without cause or notice.\\n9.2 Upon termination, Employee shall promptly return all Company property and confidential information.\\n\\n10. Miscellaneous\\n10.1 Governing Law: This Agreement shall be governed by and construed in accordance with the laws of the State of California (as to employment matters) and the State of Delaware (as to corporate and equity matters), without regard to conflicts of laws principles.\\n10.2 Entire Agreement: This Agreement, together with any equity plan documents and the PIIAA, is the entire agreement between the parties and supersedes all prior representations.\\n10.3 Amendments: Any amendments must be in writing and signed by both parties.\\n\\nIN WITNESS WHEREOF, the parties have executed this Agreement as of the date first written above.\\n\\n[Company Name]                           [Employee Name]\\nBy: _____________________           By: ____________________\\nName: ___________________           Name: ________________\\nTitle: ____________________           Date: ________________\\nDate: ____________________\\n\\nEXHIBIT A: PROPRIETARY INFORMATION AND INVENTIONS ASSIGNMENT AGREEMENT\",\n    \"clause_analysis\": [\n      {\n        \"clause_number\": \"1\",\n        \"clause_title\": \"Position and Duties\",\n        \"original_text\": \"Employee shall serve as Senior Full-Stack Developer... perform all duties... comply with all policies...\",\n        \"risk_level\": \"Low\",\n        \"issues\": [],\n        \"legal_reasoning\": \"Clearly defines job title and responsibilities. Standard language.\",\n        \"suggested_revision\": \"\"\n      },\n      {\n        \"clause_number\": \"2\",\n        \"clause_title\": \"Term of Employment\",\n        \"original_text\": \"Employment shall commence... Employment is at-will and may be terminated by either party at any time...\",\n        \"risk_level\": \"Low\",\n        \"issues\": [],\n        \"legal_reasoning\": \"Reiterates at-will status as required under California law.\",\n        \"suggested_revision\": \"\"\n      },\n      {\n        \"clause_number\": \"3\",\n        \"clause_title\": \"Compensation and Benefits\",\n        \"original_text\": \"Salary of $[Amount]... eligibility for Company benefit plans... expense reimbursement...\",\n        \"risk_level\": \"Low\",\n        \"issues\": [],\n        \"legal_reasoning\": \"Standard terms; no problematic provisions identified.\",\n        \"suggested_revision\": \"\"\n      },\n      {\n        \"clause_number\": \"4\",\n        \"clause_title\": \"Equity Compensation\",\n        \"original_text\": \"Subject to Board approval, Employee will be granted stock options or restricted stock... vesting over four years...\",\n        \"risk_level\": \"Medium\",\n        \"issues\": [\n          \"Contingent on Board approval may create uncertainty.\",\n          \"Equity plan documents control final terms\u2014potential ambiguity if not provided.\"\n        ],\n        \"legal_reasoning\": \"Standard practice, but Board discretion and separate plan documents could affect employee expectations.\",\n        \"suggested_revision\": \"Clarify Board approval is ministerial if possible, and specify that the equity plan and award agreement terms will be provided in advance.\"\n      },\n      {\n        \"clause_number\": \"5\",\n        \"clause_title\": \"Confidentiality and Proprietary Information\",\n        \"original_text\": \"Employee agrees to sign and comply with PIIAA...\",\n        \"risk_level\": \"Low\",\n        \"issues\": [],\n        \"legal_reasoning\": \"References separate, more detailed agreement covering confidentiality, which is standard and enforceable.\",\n        \"suggested_revision\": \"\"\n      },\n      {\n        \"clause_number\": \"6\",\n        \"clause_title\": \"Intellectual Property Assignment\",\n        \"original_text\": \"Employee agrees that all inventions... during employment... are property of the Company...\",\n        \"risk_level\": \"Low\",\n        \"issues\": [\n          \"Scope of assignment must comply with California Labor Code \u00a72870.\"\n        ],\n        \"legal_reasoning\": \"California law excludes inventions developed entirely on Employee's own time without using Company resources and not related to business.\",\n        \"suggested_revision\": \"Include explicit carve-out per Labor Code \u00a72870 in PIIAA and cross-reference here.\"\n      },\n      {\n        \"clause_number\": \"7\",\n        \"clause_title\": \"Non-Compete/Restriction on Post-Employment Activity\",\n        \"original_text\": \"California law prohibits the enforcement of non-compete clauses... Employee agrees not to use or disclose confidential information...\",\n        \"risk_level\": \"Medium\",\n        \"issues\": [\n          \"Any language beyond restriction on confidential information could be construed as a non-compete and be void under California law.\"\n        ],\n        \"legal_reasoning\": \"California Business & Professions Code \u00a716600 prohibits non-compete clauses except in very limited circumstances.\",\n        \"suggested_revision\": \"Remove any non-compete restrictions and instead focus on confidentiality and non-solicitation (if applicable under law).\"\n      },\n      {\n        \"clause_number\": \"8\",\n        \"clause_title\": \"At-Will Employment Acknowledgement\",\n        \"original_text\": \"This Agreement does not constitute a guarantee of employment for any specific duration...\",\n        \"risk_level\": \"Low\",\n        \"issues\": [],\n        \"legal_reasoning\": \"Clear acknowledgment of at-will status per California employment law.\",\n        \"suggested_revision\": \"\"\n      },\n      {\n        \"clause_number\": \"9\",\n        \"clause_title\": \"Termination\",\n        \"original_text\": \"Either party may terminate employment at any time... Employee must return all Company property...\",\n        \"risk_level\": \"Low\",\n        \"issues\": [],\n        \"legal_reasoning\": \"Standard clause consistent with at-will employment.\",\n        \"suggested_revision\": \"\"\n      },\n      {\n        \"clause_number\": \"10\",\n        \"clause_title\": \"Miscellaneous\",\n        \"original_text\": \"Governing law... Entire Agreement... Amendments...\",\n        \"risk_level\": \"Low\",\n        \"issues\": [\n          \"Split application of California and Delaware law could result in confusion if not carefully managed.\"\n        ],\n        \"legal_reasoning\": \"California law must apply to wage/hour, employment, and IP matters, while Delaware applies to the company's equity/corporate governance.\",\n        \"suggested_revision\": \"Specify scope of each state's law for clarity, explicitly stating that employment law matters are governed by California.\"\n      }\n    ],\n    \"overall_risks\": [\n      {\n        \"risk_category\": \"Non-Compete\",\n        \"severity\": \"High\",\n        \"description\": \"Non-compete clauses are generally void and unenforceable in California, except in narrow circumstances (sale of business, etc.).\",\n        \"mitigation\": \"Delete any restrictive language that could be interpreted as a non-compete. Focus on confidential information protection.\"\n      },\n      {\n        \"risk_category\": \"Intellectual Property Assignment\",\n        \"severity\": \"Medium\",\n        \"description\": \"Overbroad assignment clauses that do not account for California Labor Code \u00a72870 may be void.\",\n        \"mitigation\": \"Include a statutory carve-out and provide clear written notice per law.\"\n      },\n      {\n        \"risk_category\": \"Equity Grant Uncertainty\",\n        \"severity\": \"Medium\",\n        \"description\": \"Equity grants subject to Board approval and governed by separate documents could create ambiguity for the employee.\",\n        \"mitigation\": \"Clarify that Board approval is a procedural step and provide all equity grant documents up front.\"\n      }\n    ],\n    \"revision_summary\": \"Key recommended changes include: (1) removing non-compete language or ensuring any restrictions are limited strictly to confidentiality and non-solicitation to be California-compliant, (2) explicitly referencing the California Labor Code \u00a72870 carve-out in IP assignment, and (3) clarifying the status and process for equity grant approvals and documentation.\",\n    \"client_impact\": \"These revisions reduce the risk of unenforceable or illegal contract provisions, minimize the potential for future disputes, and ensure compliance with California employee rights\u2014protecting both the company and the employee.\",\n    \"next_steps\": [\n      \"Update the Intellectual Property Assignment clause and PIIAA to explicitly reference and comply with CA Labor Code \u00a72870.\",\n      \"Delete any non-compete terms; focus on confidentiality and (if needed) allowable non-solicitation language.\",\n      \"Ensure equity grant procedure, vesting, and all relevant documents are provided to the employee.\",\n      \"Review and align governing law provisions to avoid ambiguity.\",\n      \"Have legal counsel review the final draft for compliance with California and Delaware law.\"\n    ]\n  },\n  \"metadata\": {\n    \"agent_name\": \"Contract Analysis & Drafting Agent\",\n    \"timestamp\": \"2024-06-15T15:25:00Z\",\n    \"trigger_source\": \"Generate Draft on Matter Detail Screen\"\n  }\n}"
+}

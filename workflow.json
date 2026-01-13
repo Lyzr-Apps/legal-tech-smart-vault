@@ -1,0 +1,53 @@
+{
+  "nodes": [
+    {
+      "id": "user_input",
+      "type": "Input",
+      "label": "Matter Submission",
+      "nodeCategory": "input",
+      "position": {"x": 100, "y": 200}
+    },
+    {
+      "id": "matter_intake_agent",
+      "type": "Agent",
+      "label": "Matter Intake Agent",
+      "nodeCategory": "agent",
+      "agent_id": "696687cce2fc11fb41b4602f",
+      "position": {"x": 400, "y": 200}
+    },
+    {
+      "id": "contract_analysis_agent",
+      "type": "Agent",
+      "label": "Contract Analysis & Drafting Agent",
+      "nodeCategory": "agent",
+      "agent_id": "696687ebe2fc11fb41b46037",
+      "position": {"x": 700, "y": 200}
+    },
+    {
+      "id": "lawyer_review_agent",
+      "type": "Agent",
+      "label": "Lawyer Review Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6966880de2fc11fb41b46044",
+      "position": {"x": 1000, "y": 200}
+    },
+    {
+      "id": "final_output",
+      "type": "Output",
+      "label": "Client-Ready Summary",
+      "nodeCategory": "end",
+      "position": {"x": 1300, "y": 200}
+    }
+  ],
+  "edges": [
+    {"source": "user_input", "target": "matter_intake_agent"},
+    {"source": "matter_intake_agent", "target": "contract_analysis_agent"},
+    {"source": "contract_analysis_agent", "target": "lawyer_review_agent"},
+    {"source": "lawyer_review_agent", "target": "final_output"}
+  ],
+  "metadata": {
+    "workflow_pattern": "Multiple Independent Agents",
+    "total_agents": 3,
+    "creation_date": "2026-01-13"
+  }
+}

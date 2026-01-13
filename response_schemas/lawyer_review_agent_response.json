@@ -1,0 +1,492 @@
+{
+  "agent_name": "Lawyer Review Agent",
+  "agent_id": "6966880de2fc11fb41b46044",
+  "agent_purpose": "assistant",
+  "description": "Generates finalization checklist, AI confidence assessments, human judgment flags, and client-ready summaries for lawyer review process",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "review_id": "string",
+      "contract_type": "string",
+      "finalization_checklist": [
+        {
+          "category": "string",
+          "items": [
+            {
+              "item": "string",
+              "status": "string",
+              "priority": "string",
+              "notes": "string"
+            }
+          ]
+        }
+      ],
+      "ai_confidence_levels": [
+        {
+          "section": "string",
+          "confidence": "string",
+          "confidence_score": "number",
+          "reasoning": "string",
+          "review_priority": "string"
+        }
+      ],
+      "human_judgment_required": [
+        {
+          "section": "string",
+          "issue": "string",
+          "context": "string",
+          "considerations": [
+            "string"
+          ],
+          "suggested_questions": [
+            "string"
+          ]
+        }
+      ],
+      "client_ready_summary": {
+        "executive_summary": "string",
+        "key_terms": [
+          {
+            "term": "string",
+            "explanation": "string"
+          }
+        ],
+        "risk_overview": "string",
+        "next_steps": [
+          "string"
+        ],
+        "timeline": "string"
+      },
+      "quality_assurance": {
+        "completeness_check": "boolean",
+        "consistency_check": "boolean",
+        "compliance_check": "boolean",
+        "formatting_check": "boolean"
+      },
+      "lawyer_notes": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string",
+      "trigger_source": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "review_id": "review-emp-agrmt-20240611-001",
+      "contract_type": "Employment Agreement",
+      "finalization_checklist": [
+        {
+          "category": "Legal Accuracy",
+          "items": [
+            {
+              "item": "Review non-compete provision for compliance with California law",
+              "status": "Not Started",
+              "priority": "Critical",
+              "notes": "Non-compete clauses are generally unenforceable in California; must assess legality and consider alternatives."
+            },
+            {
+              "item": "Verify that equity vesting terms are stated accurately and align with plan documents",
+              "status": "Not Started",
+              "priority": "High",
+              "notes": "Double-check cliff, schedule, and acceleration terms, especially on termination."
+            },
+            {
+              "item": "Confirm IP assignment language covers all relevant inventions and complies with local statutory carve-outs",
+              "status": "Not Started",
+              "priority": "High",
+              "notes": "California Labor Code \u00a72870 limits employer IP claim rights."
+            },
+            {
+              "item": "Validate at-will employment provision and ensure accurate representation under California law",
+              "status": "Not Started",
+              "priority": "Medium",
+              "notes": "Ensure employee is not inadvertently promised ongoing or guaranteed employment."
+            }
+          ]
+        },
+        {
+          "category": "Client Requirements",
+          "items": [
+            {
+              "item": "Ensure business-critical IP is fully protected by assignment provision",
+              "status": "Not Started",
+              "priority": "High",
+              "notes": "Ask client about any special IP, software, or inventions to be specifically addressed."
+            },
+            {
+              "item": "Customize equity vesting and acceleration to client\u2019s intent",
+              "status": "Not Started",
+              "priority": "Medium",
+              "notes": "Confirm with client if 'double-trigger' acceleration provisions are required."
+            },
+            {
+              "item": "Address confidentiality, non-solicitation, and code of conduct",
+              "status": "In Progress",
+              "priority": "Medium",
+              "notes": "Confirm scope of each clause conforms to client preferences and California law."
+            }
+          ]
+        },
+        {
+          "category": "Risk Assessment",
+          "items": [
+            {
+              "item": "Identify risks associated with unenforceable or overbroad restrictions",
+              "status": "Not Started",
+              "priority": "High",
+              "notes": "Highlight risks of including an invalid non-compete in an otherwise valuable agreement."
+            },
+            {
+              "item": "Assess potential exposure from equity vesting on early employee departure",
+              "status": "Not Started",
+              "priority": "Medium",
+              "notes": "Check for clawback or forfeiture provisions upon separation."
+            }
+          ]
+        }
+      ],
+      "ai_confidence_levels": [
+        {
+          "section": "Non-Compete Clause",
+          "confidence": "Low",
+          "confidence_score": 30,
+          "reasoning": "California law generally renders such clauses unenforceable with limited exceptions; high litigation risk.",
+          "review_priority": "Critical"
+        },
+        {
+          "section": "Equity Vesting Provisions",
+          "confidence": "Medium",
+          "confidence_score": 65,
+          "reasoning": "Standard forms are reliable, but nuances around acceleration and forfeiture require bespoke legal review.",
+          "review_priority": "High"
+        },
+        {
+          "section": "Intellectual Property Assignment",
+          "confidence": "Medium",
+          "confidence_score": 60,
+          "reasoning": "Template language generally effective, but statutory carve-outs in California demand careful attorney calibration.",
+          "review_priority": "High"
+        },
+        {
+          "section": "At-Will Employment Language",
+          "confidence": "High",
+          "confidence_score": 90,
+          "reasoning": "At-will clauses are standardized in California; legal risks minimal if language is clear.",
+          "review_priority": "Medium"
+        },
+        {
+          "section": "Confidentiality/Non-Solicitation Clauses",
+          "confidence": "High",
+          "confidence_score": 85,
+          "reasoning": "Typical confidentiality clauses are enforceable; non-solicitation is generally permissible if limited to client lists and not overbroad.",
+          "review_priority": "Medium"
+        }
+      ],
+      "human_judgment_required": [
+        {
+          "section": "Non-Compete Clause",
+          "issue": "Legality and enforceability in California",
+          "context": "Non-compete agreements are usually void in California, except for narrow statutory exceptions (e.g., sale of a business).",
+          "considerations": [
+            "Does the role actually require a non-compete or can risks be mitigated otherwise?",
+            "Is there a business justification for inclusion, or should it be removed to avoid risk?"
+          ],
+          "suggested_questions": [
+            "What is the business rationale for including this provision?",
+            "Could alternative protections (e.g., confidentiality, non-solicitation) sufficiently protect company interests?"
+          ]
+        },
+        {
+          "section": "Equity Vesting Schedule & Acceleration",
+          "issue": "Uniqueness or client-specific needs",
+          "context": "Standard schedules may not fit special cases (e.g., founders, CTOs); 'double-trigger' acceleration can have significant financial impact.",
+          "considerations": [
+            "Does the client want single or double-trigger acceleration?",
+            "Are all vesting events and forfeiture scenarios clear and appropriate?"
+          ],
+          "suggested_questions": [
+            "Are there anticipated transactions (e.g., sale or merger) impacting vesting?",
+            "Should equity provisions be aligned with broader company policy or tailored?"
+          ]
+        },
+        {
+          "section": "IP Assignment (Statutory Carve-Outs)",
+          "issue": "Compliance with California Labor Code \u00a72870",
+          "context": "California excludes certain inventions developed entirely on employees' own time/resources.",
+          "considerations": [
+            "Is the assignment clause overreaching and possibly void under statute?",
+            "Do company policies clarify IP developed outside scope of employment?"
+          ],
+          "suggested_questions": [
+            "Does the client want to notify employees specifically about their statutory rights?",
+            "Is a separate carve-out notice required?"
+          ]
+        }
+      ],
+      "client_ready_summary": {
+        "executive_summary": "This Employment Agreement outlines the core terms of your relationship with your employee, including terms surrounding equity vesting, intellectual property (IP) protection, and restrictive covenants. While the agreement protects your business interests, California law imposes unique limits, especially on non-compete clauses and IP assignments.",
+        "key_terms": [
+          {
+            "term": "Equity Vesting",
+            "explanation": "Governs when and how the employee earns ownership in company stock or options - typically over several years, sometimes with special rules if their employment ends or the company is sold."
+          },
+          {
+            "term": "Non-Compete",
+            "explanation": "A restriction intended to prevent the employee from working for a competitor after leaving. In California, this is usually not enforceable except in very rare circumstances."
+          },
+          {
+            "term": "IP Assignment",
+            "explanation": "Ensures that inventions and works related to the job become company property, but there are exceptions for things created entirely on the employee\u2019s own time."
+          },
+          {
+            "term": "At-Will Employment",
+            "explanation": "Either the employer or employee can end the employment relationship at any time, for any legal reason."
+          },
+          {
+            "term": "Confidentiality",
+            "explanation": "Requires the employee to keep company information private both during and after employment."
+          }
+        ],
+        "risk_overview": "The primary legal risk is including a non-compete clause, which is not enforceable in California and might expose the company to claims or penalties. Equity and IP clauses require precise wording to protect business interests and comply with state law. Failure to align provisions with California\u2019s strict rules can create enforceability problems or employee claims.",
+        "next_steps": [
+          "Lawyer to review and revise non-compete and IP assignment provisions for California compliance.",
+          "Confirm with your legal reviewer the exact equity vesting terms you intend to offer.",
+          "Discuss whether you want additional confidentiality or non-solicitation protections.",
+          "Finalize agreement in line with business objectives and legal requirements."
+        ],
+        "timeline": "Lawyer review and final edits typically completed within 2-5 business days, depending on feedback and necessary changes."
+      },
+      "quality_assurance": {
+        "completeness_check": false,
+        "consistency_check": true,
+        "compliance_check": false,
+        "formatting_check": true
+      },
+      "lawyer_notes": [
+        "Non-compete requires immediate attention\u2014consider removal or replacement with permissible restrictions.",
+        "IP assignment clause must be checked for compliance with California\u2019s statutory carve-outs; may require separate employee notice.",
+        "Equity vesting terms should be tailored to fit client business needs and harmonized with company-wide policy and cap table.",
+        "Recommend clear communication to client regarding the risks associated with non-compliant clauses."
+      ]
+    },
+    "metadata": {
+      "agent_name": "Lawyer Review Agent",
+      "timestamp": "2024-06-11T14:22:00Z",
+      "trigger_source": "Start Review on Lawyer Review Dashboard"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-13T18:04:15.872101",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "review_id": "review-emp-agrmt-20240611-001",
+      "contract_type": "Employment Agreement",
+      "finalization_checklist": [
+        {
+          "category": "Legal Accuracy",
+          "items": [
+            {
+              "item": "Review non-compete provision for compliance with California law",
+              "status": "Not Started",
+              "priority": "Critical",
+              "notes": "Non-compete clauses are generally unenforceable in California; must assess legality and consider alternatives."
+            },
+            {
+              "item": "Verify that equity vesting terms are stated accurately and align with plan documents",
+              "status": "Not Started",
+              "priority": "High",
+              "notes": "Double-check cliff, schedule, and acceleration terms, especially on termination."
+            },
+            {
+              "item": "Confirm IP assignment language covers all relevant inventions and complies with local statutory carve-outs",
+              "status": "Not Started",
+              "priority": "High",
+              "notes": "California Labor Code \u00a72870 limits employer IP claim rights."
+            },
+            {
+              "item": "Validate at-will employment provision and ensure accurate representation under California law",
+              "status": "Not Started",
+              "priority": "Medium",
+              "notes": "Ensure employee is not inadvertently promised ongoing or guaranteed employment."
+            }
+          ]
+        },
+        {
+          "category": "Client Requirements",
+          "items": [
+            {
+              "item": "Ensure business-critical IP is fully protected by assignment provision",
+              "status": "Not Started",
+              "priority": "High",
+              "notes": "Ask client about any special IP, software, or inventions to be specifically addressed."
+            },
+            {
+              "item": "Customize equity vesting and acceleration to client\u2019s intent",
+              "status": "Not Started",
+              "priority": "Medium",
+              "notes": "Confirm with client if 'double-trigger' acceleration provisions are required."
+            },
+            {
+              "item": "Address confidentiality, non-solicitation, and code of conduct",
+              "status": "In Progress",
+              "priority": "Medium",
+              "notes": "Confirm scope of each clause conforms to client preferences and California law."
+            }
+          ]
+        },
+        {
+          "category": "Risk Assessment",
+          "items": [
+            {
+              "item": "Identify risks associated with unenforceable or overbroad restrictions",
+              "status": "Not Started",
+              "priority": "High",
+              "notes": "Highlight risks of including an invalid non-compete in an otherwise valuable agreement."
+            },
+            {
+              "item": "Assess potential exposure from equity vesting on early employee departure",
+              "status": "Not Started",
+              "priority": "Medium",
+              "notes": "Check for clawback or forfeiture provisions upon separation."
+            }
+          ]
+        }
+      ],
+      "ai_confidence_levels": [
+        {
+          "section": "Non-Compete Clause",
+          "confidence": "Low",
+          "confidence_score": 30,
+          "reasoning": "California law generally renders such clauses unenforceable with limited exceptions; high litigation risk.",
+          "review_priority": "Critical"
+        },
+        {
+          "section": "Equity Vesting Provisions",
+          "confidence": "Medium",
+          "confidence_score": 65,
+          "reasoning": "Standard forms are reliable, but nuances around acceleration and forfeiture require bespoke legal review.",
+          "review_priority": "High"
+        },
+        {
+          "section": "Intellectual Property Assignment",
+          "confidence": "Medium",
+          "confidence_score": 60,
+          "reasoning": "Template language generally effective, but statutory carve-outs in California demand careful attorney calibration.",
+          "review_priority": "High"
+        },
+        {
+          "section": "At-Will Employment Language",
+          "confidence": "High",
+          "confidence_score": 90,
+          "reasoning": "At-will clauses are standardized in California; legal risks minimal if language is clear.",
+          "review_priority": "Medium"
+        },
+        {
+          "section": "Confidentiality/Non-Solicitation Clauses",
+          "confidence": "High",
+          "confidence_score": 85,
+          "reasoning": "Typical confidentiality clauses are enforceable; non-solicitation is generally permissible if limited to client lists and not overbroad.",
+          "review_priority": "Medium"
+        }
+      ],
+      "human_judgment_required": [
+        {
+          "section": "Non-Compete Clause",
+          "issue": "Legality and enforceability in California",
+          "context": "Non-compete agreements are usually void in California, except for narrow statutory exceptions (e.g., sale of a business).",
+          "considerations": [
+            "Does the role actually require a non-compete or can risks be mitigated otherwise?",
+            "Is there a business justification for inclusion, or should it be removed to avoid risk?"
+          ],
+          "suggested_questions": [
+            "What is the business rationale for including this provision?",
+            "Could alternative protections (e.g., confidentiality, non-solicitation) sufficiently protect company interests?"
+          ]
+        },
+        {
+          "section": "Equity Vesting Schedule & Acceleration",
+          "issue": "Uniqueness or client-specific needs",
+          "context": "Standard schedules may not fit special cases (e.g., founders, CTOs); 'double-trigger' acceleration can have significant financial impact.",
+          "considerations": [
+            "Does the client want single or double-trigger acceleration?",
+            "Are all vesting events and forfeiture scenarios clear and appropriate?"
+          ],
+          "suggested_questions": [
+            "Are there anticipated transactions (e.g., sale or merger) impacting vesting?",
+            "Should equity provisions be aligned with broader company policy or tailored?"
+          ]
+        },
+        {
+          "section": "IP Assignment (Statutory Carve-Outs)",
+          "issue": "Compliance with California Labor Code \u00a72870",
+          "context": "California excludes certain inventions developed entirely on employees' own time/resources.",
+          "considerations": [
+            "Is the assignment clause overreaching and possibly void under statute?",
+            "Do company policies clarify IP developed outside scope of employment?"
+          ],
+          "suggested_questions": [
+            "Does the client want to notify employees specifically about their statutory rights?",
+            "Is a separate carve-out notice required?"
+          ]
+        }
+      ],
+      "client_ready_summary": {
+        "executive_summary": "This Employment Agreement outlines the core terms of your relationship with your employee, including terms surrounding equity vesting, intellectual property (IP) protection, and restrictive covenants. While the agreement protects your business interests, California law imposes unique limits, especially on non-compete clauses and IP assignments.",
+        "key_terms": [
+          {
+            "term": "Equity Vesting",
+            "explanation": "Governs when and how the employee earns ownership in company stock or options - typically over several years, sometimes with special rules if their employment ends or the company is sold."
+          },
+          {
+            "term": "Non-Compete",
+            "explanation": "A restriction intended to prevent the employee from working for a competitor after leaving. In California, this is usually not enforceable except in very rare circumstances."
+          },
+          {
+            "term": "IP Assignment",
+            "explanation": "Ensures that inventions and works related to the job become company property, but there are exceptions for things created entirely on the employee\u2019s own time."
+          },
+          {
+            "term": "At-Will Employment",
+            "explanation": "Either the employer or employee can end the employment relationship at any time, for any legal reason."
+          },
+          {
+            "term": "Confidentiality",
+            "explanation": "Requires the employee to keep company information private both during and after employment."
+          }
+        ],
+        "risk_overview": "The primary legal risk is including a non-compete clause, which is not enforceable in California and might expose the company to claims or penalties. Equity and IP clauses require precise wording to protect business interests and comply with state law. Failure to align provisions with California\u2019s strict rules can create enforceability problems or employee claims.",
+        "next_steps": [
+          "Lawyer to review and revise non-compete and IP assignment provisions for California compliance.",
+          "Confirm with your legal reviewer the exact equity vesting terms you intend to offer.",
+          "Discuss whether you want additional confidentiality or non-solicitation protections.",
+          "Finalize agreement in line with business objectives and legal requirements."
+        ],
+        "timeline": "Lawyer review and final edits typically completed within 2-5 business days, depending on feedback and necessary changes."
+      },
+      "quality_assurance": {
+        "completeness_check": false,
+        "consistency_check": true,
+        "compliance_check": false,
+        "formatting_check": true
+      },
+      "lawyer_notes": [
+        "Non-compete requires immediate attention\u2014consider removal or replacement with permissible restrictions.",
+        "IP assignment clause must be checked for compliance with California\u2019s statutory carve-outs; may require separate employee notice.",
+        "Equity vesting terms should be tailored to fit client business needs and harmonized with company-wide policy and cap table.",
+        "Recommend clear communication to client regarding the risks associated with non-compliant clauses."
+      ]
+    },
+    "metadata": {
+      "agent_name": "Lawyer Review Agent",
+      "timestamp": "2024-06-11T14:22:00Z",
+      "trigger_source": "Start Review on Lawyer Review Dashboard"
+    }
+  },
+  "test_passed": true
+}
